@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "approvepost": {
+      "type": "http",
+      "url": "https://approvepost.app/api/mcp"
+    }
+  }
+}

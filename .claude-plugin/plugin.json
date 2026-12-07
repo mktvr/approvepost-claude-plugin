@@ -1,0 +1,11 @@
+{
+  "name": "approvepost",
+  "displayName": "ApprovePost",
+  "version": "1.0.0",
+  "description": "Client approval for social media posts, for freelance social media managers and small agencies. Send one private link; the client approves each post or requests changes without an account. Does not schedule or publish posts.",
+  "author": { "name": "ApprovePost", "url": "https://approvepost.app/" },
+  "homepage": "https://approvepost.app/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://approvepost.app/privacy",
+  "keywords": ["social media approval", "social media approval tool", "content approval software", "online proofing software"]
+}
