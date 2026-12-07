@@ -1,6 +1,6 @@
 ---
 name: prepare-review
-description: This skill should be used when the user asks to "send posts for approval", "prepare a client review", "upload my content plan to ApprovePost", "create an approval request", or "get a review link".
+description: This skill should be used when the user wants a client to sign off on social media posts, for example "send posts for approval", "prepare a client review", "upload my content plan to ApprovePost", "create an approval request", or "get a review link".
 ---
 
 # Prepare a client review

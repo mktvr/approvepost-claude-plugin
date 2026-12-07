@@ -1,6 +1,6 @@
 ---
 name: process-feedback
-description: This skill should be used when the user asks "what did the client say", "check approval status", "process client feedback", "start a new review round", or "export approved posts".
+description: This skill should be used when the user wants to follow up on an ApprovePost client review, for example "what did the client say", "which posts are still waiting for approval", "check approval status", "process client feedback", "start a new review round", or "export approved posts".
 ---
 
 # Process client feedback

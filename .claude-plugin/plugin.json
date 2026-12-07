@@ -2,10 +2,15 @@
   "name": "approvepost",
   "displayName": "ApprovePost",
   "version": "1.0.0",
-  "description": "Client approval for social media posts, for freelance social media managers and small agencies. Send one private link; the client approves each post or requests changes without an account. Does not schedule or publish posts.",
+  "description": "Get social media posts approved without messy emails and chats. Turn a content plan into one private review link, let your client approve each post or request changes with no account, then revise and export from Claude. For social media freelancers and small agencies. Does not schedule or publish.",
   "author": { "name": "ApprovePost", "url": "https://approvepost.app/" },
   "homepage": "https://approvepost.app/",
+  "repository": "https://github.com/mktvr/approvepost-claude-plugin",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://approvepost.app/mcp",
+  "supportUrl": "https://approvepost.app/contact",
   "privacyPolicyUrl": "https://approvepost.app/privacy",
+  "termsOfServiceUrl": "https://approvepost.app/terms",
   "keywords": ["social media approval", "social media approval tool", "content approval software", "online proofing software"]
 }
